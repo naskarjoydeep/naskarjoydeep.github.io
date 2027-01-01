@@ -1,5 +1,1460 @@
 [
   {
+    "id": "2612.41508v2",
+    "title": "The Vacuum Violates Holographic Entropy Inequalities",
+    "authors": [
+      "Houssam Ennoura"
+    ],
+    "categories": [
+      "gr-qc",
+      "hep-th",
+      "quant-ph"
+    ],
+    "published": "2026-12-24",
+    "link": "https://arxiv.org/abs/2612.41508v2",
+    "summary": "Evidence had suggested that all static holographic entropy inequalities hold at unequal times. They do not, even in the vacuum dual to empty anti-de Sitter space in four or more bulk dimensions. One such inequality, for five boundary regions, bounds a correlation by the sum of three others. In the vacuum all four can take any positive values independently. The violation comes from the shear of bulk light rays, which enters the correlation through its square. The holographic entropy cone at unequal times is therefore strictly larger than the static one.",
+    "matched_terms": [
+      "entropy inequalit",
+      "holographic entropy cone",
+      "de Sitter"
+    ],
+    "matched_authors": [],
+    "score": 0.1836,
+    "closest": {
+      "label": "On the completeness of contraction map proof method for holographic entropy inequalities",
+      "row": "Entropy cone",
+      "link": "https://arxiv.org/abs/2506.18086"
+    },
+    "issue": "2027-01-01",
+    "rank": 1
+  },
+  {
+    "id": "2612.45188v1",
+    "title": "Complex Nature of Time-like Entanglement Entropy",
+    "authors": [
+      "Shu Ichikawa",
+      "Tadashi Takayanagi",
+      "Seiya Tanaka",
+      "Kenya Tasuki"
+    ],
+    "categories": [
+      "cond-mat.stat-mech",
+      "hep-th",
+      "quant-ph"
+    ],
+    "published": "2026-12-28",
+    "link": "https://arxiv.org/abs/2612.45188v1",
+    "summary": "We clarify the quantum-information-theoretic meaning of the complex-valued time-like entanglement entropy (TEE). For a subsystem $A$ at two times related by a unitary evolution, we prove that the imaginary part of TEE is bounded by the geometric mean of the initial and final entanglement negativities. This bound is saturated when the unitary is local, implying that the imaginary part of TEE measures causal influence in the presence of quantum entanglement between $A$ and its complement $B$. Local quenches in the 2d free scalar CFT reproduce this behavior via a quasiparticle picture.",
+    "matched_terms": [
+      "entanglement entropy",
+      "time-like entanglement"
+    ],
+    "matched_authors": [
+      "Takayanagi"
+    ],
+    "score": 0.1232,
+    "closest": {
+      "label": "Topological entanglement entropy meets holographic entropy inequalities",
+      "row": "Entropy cone",
+      "link": "https://arxiv.org/abs/2412.05484"
+    },
+    "issue": "2027-01-01",
+    "rank": 2
+  },
+  {
+    "id": "2612.45463v1",
+    "title": "Adapting Quantum Codes to New Errors",
+    "authors": [
+      "Ning Bao",
+      "Christian Ferko",
+      "Jacob March"
+    ],
+    "categories": [
+      "quant-ph"
+    ],
+    "published": "2026-12-28",
+    "link": "https://arxiv.org/abs/2612.45463v1",
+    "summary": "Quantum error correcting codes are typically designed to correct arbitrary errors acting on up to a specified number of qubits, a requirement which limits their rate via the quantum Singleton bound. In practice, however, only a few specific multi-qubit errors may occur frequently enough to warrant correction, and new ones may become important as a device is characterized and improved. We present an algorithm that adapts an existing quantum error correcting code to correct additional, possibly non-Pauli, errors while seeking to minimize the number of added physical qubits. We use machine learning to rank several specialized code construction procedures, with direct minimization of the Knill-Laflamme loss as a fallback. On a benchmark of 110 problems involving up to 32 physical qubits, our algorithm solves an average of 96.7 problems within five minutes per problem, compared with 80.0 for the strongest of three competing approaches.",
+    "matched_terms": [
+      "quantum error correcting code",
+      "machine learning"
+    ],
+    "matched_authors": [
+      "Ning Bao",
+      "Ferko"
+    ],
+    "collaborator": true,
+    "score": 0.1222,
+    "closest": {
+      "label": "Code properties of the holographic Sierpinski triangle",
+      "row": "Bulk reconstruction",
+      "link": "https://arxiv.org/abs/2203.01379"
+    },
+    "issue": "2027-01-01",
+    "rank": 3
+  },
+  {
+    "id": "2612.46603v1",
+    "title": "Holographic entanglement entropy at large dimensions and temperatures",
+    "authors": [
+      "Mir Afrasiar",
+      "Matti Järvinen"
+    ],
+    "categories": [
+      "hep-th"
+    ],
+    "published": "2026-12-29",
+    "link": "https://arxiv.org/abs/2612.46603v1",
+    "summary": "We study holographic entanglement entropy at high temperature and large spacetime dimensions in asymptotically AdS black hole backgrounds. We first extend the strip analysis of a previous article to generalized spherical entangling regions, obtaining a thermal volume contribution together with a term proportional to the area of the entangling boundary. Furthermore, we develop a construction for arbitrary smooth entangling regions, showing that the leading finite correction depends on the geometry of the region only through its boundary area. The coefficient of the area term is independent of the local shape in any number of dimensions and agrees with the corresponding strip result, while dependence on boundary curvature enters at subleading orders in the high-temperature expansion. Taking the number of dimensions to be large, this area coefficient is determined by the thermodynamic properties of the state.",
+    "matched_terms": [
+      "holographic entanglement",
+      "entanglement entropy"
+    ],
+    "matched_authors": [],
+    "score": 0.1192,
+    "closest": {
+      "label": "Properties of the contraction map for holographic entanglement entropy inequalities",
+      "row": "Entropy cone",
+      "link": "https://arxiv.org/abs/2403.13283"
+    },
+    "issue": "2027-01-01",
+    "rank": 4
+  },
+  {
+    "id": "2612.45412v1",
+    "title": "Resolving virtual bonds: Bulk reconstruction from separable measurement",
+    "authors": [
+      "Takato Mori",
+      "Beni Yoshida"
+    ],
+    "categories": [
+      "hep-th",
+      "quant-ph"
+    ],
+    "published": "2026-12-28",
+    "link": "https://arxiv.org/abs/2612.45412v1",
+    "summary": "The entanglement wedge of two boundary regions $A$ and $B$ can be strictly larger than the union of their individual entanglement wedges, $\\mathcal E_A\\cup\\mathcal E_B\\subsetneq \\mathcal E_{AB}$, reflecting the nonlocal algebraic structure of holographic bulk reconstruction. This raises the question of what classes of boundary operations are required to reconstruct different parts of $\\mathcal E_{AB}$. Here we study bulk reconstruction by separable measurements (SEP), a class of operations intermediate between local operations and classical communication (LOCC) and unrestricted joint operations (FULL). We introduce a \\emph{GHZ membrane} by replacing entangled virtual bonds along a bulk surface with GHZ-type bonds in random tensor networks. We show that the virtual-bond information recorded by such a membrane can be resolved by separable measurements on $AB$ even when the membrane extends outside the individual entanglement wedges. We develop a geometric criterion for separable reconstruction and demonstrate in vacuum AdS that the hierarchy of boundary operations, ${\\rm LO} \\subsetneq {\\rm 1WAY\\text{-}LOCC} \\subsetneq {\\rm SEP} \\subsetneq {\\rm FULL}$ can be manifested as distinct bulk reconstruction regions. From a quantum-information perspective, we show that a shared classical label encoded in products of independent random high-rank projectors can be resolved by SEP with asymptotically unit probability, whereas the optimal success probability under one-way LOCC is exponentially small.",
+    "matched_terms": [
+      "entanglement wedge",
+      "bulk reconstruction",
+      "random tensor",
+      "tensor network"
+    ],
+    "matched_authors": [
+      "Yoshida"
+    ],
+    "score": 0.1109,
+    "closest": {
+      "label": "Reconstruction wedges in $\\mathrm{AdS}/\\mathrm{CFT}$ with boundary fractallike structures",
+      "row": "Bulk reconstruction",
+      "link": "https://arxiv.org/abs/2209.15026"
+    },
+    "issue": "2027-01-01",
+    "rank": 5
+  },
+  {
+    "id": "2612.46673v1",
+    "title": "Holographic Entanglement Distinguishes Spacetime from Space",
+    "authors": [
+      "Xin-Xiang Ju",
+      "Eli Root"
+    ],
+    "categories": [
+      "hep-th"
+    ],
+    "published": "2026-12-29",
+    "link": "https://arxiv.org/abs/2612.46673v1",
+    "summary": "We show that entanglement entropies on a single boundary Cauchy slice can reveal the time direction of the bulk. In pure AdS\\(_4\\), we construct a collection of boundary regions whose entropies cannot be simultaneously reproduced by the Ryu--Takayanagi (RT) formula on any bulk spatial slice. For this configuration, the covariant Hubeny--Rangamani--Takayanagi (HRT) formula yields entropies that violate the five-party conditional Ingleton inequality, a holographic entropy inequality obeyed by all RT entropies. Our analytic calculation reveals that the leading violation arises from a cross term between the shear tensors of two HRT surfaces. Our findings establish that the HRT and RT entropy cones are distinct, resolving a question that has remained open for over a decade. Remarkably, the HRT entropy cone is not even contained in the stabilizer entropy cone, revealing the necessity of nonlocal magic in covariant holography.",
+    "matched_terms": [
+      "holographic entanglement",
+      "entropy inequalit",
+      "HRT",
+      "stabilizer entropy cone"
+    ],
+    "matched_authors": [],
+    "score": 0.1063,
+    "closest": {
+      "label": "Properties of the contraction map for holographic entanglement entropy inequalities",
+      "row": "Entropy cone",
+      "link": "https://arxiv.org/abs/2403.13283"
+    },
+    "issue": "2027-01-01",
+    "rank": 6
+  },
+  {
+    "id": "2612.48679v1",
+    "title": "Conformal Embeddings from the Magic Triangle at Negative Levels",
+    "authors": [
+      "Kimyeong Lee",
+      "Kaiwen Sun"
+    ],
+    "categories": [
+      "hep-th",
+      "math-ph",
+      "math.QA"
+    ],
+    "published": "2026-12-30",
+    "link": "https://arxiv.org/abs/2612.48679v1",
+    "summary": "The Cvitanović--Deligne exceptional series links two-dimensional rational conformal field theories to the vertex operator algebras of four-dimensional $\\mathcal N=2$ superconformal theories. At levels $1$ and $-1-h^\\vee/6$ the vacuum characters of the series obey second-order modular linear differential equations. The magic triangle unifies this series with the Freudenthal--Tits magic square of supergravity symmetries. We use the magic triangle to give a uniform construction of conformal embeddings at negative levels and determine the branching rules.",
+    "matched_terms": [
+      "operator algebra"
+    ],
+    "matched_authors": [],
+    "collaborator": true,
+    "score": 0.0948,
+    "closest": {
+      "label": "Structure constants in conformal field theories from entanglement bootstrap",
+      "row": "",
+      "link": "https://arxiv.org/abs/2612.29315"
+    },
+    "issue": "2027-01-01",
+    "rank": 7
+  },
+  {
+    "id": "2612.45162v1",
+    "title": "Reconstructing 2D CFT Spectra with the Iterative Modular Bootstrap",
+    "authors": [
+      "Zechuan Zheng"
+    ],
+    "categories": [
+      "cond-mat.stat-mech",
+      "hep-th"
+    ],
+    "published": "2026-12-28",
+    "link": "https://arxiv.org/abs/2612.45162v1",
+    "summary": "We develop an iterative modular bootstrap that exploits the integrality of Virasoro primary multiplicities to progressively refine bounds on the spectrum. Under simple assumptions on the low-lying spectrum and symmetries, we find evidence that modular invariance and unitarity can isolate the spectra of several recently proposed irrational conformal field theories. In our most precise example, we determine both the central charge and the lowest nontrivial scaling dimension to at least 30 decimal places. This approach opens the possibility of systematically mapping out the space of two-dimensional Virasoro conformal field theories.",
+    "matched_terms": [
+      "Virasoro",
+      "modular invariance"
+    ],
+    "matched_authors": [],
+    "score": 0.0942,
+    "closest": {
+      "label": "Structure constants in conformal field theories from entanglement bootstrap",
+      "row": "",
+      "link": "https://arxiv.org/abs/2612.29315"
+    },
+    "issue": "2027-01-01",
+    "rank": 8
+  },
+  {
+    "id": "2612.49186v1",
+    "title": "Cosmological Edge Modes and the Trace of Double-Scaled SYK",
+    "authors": [
+      "Sergio E. Aguilar-Gutierrez"
+    ],
+    "categories": [
+      "gr-qc",
+      "hep-th",
+      "quant-ph"
+    ],
+    "published": "2026-12-30",
+    "link": "https://arxiv.org/abs/2612.49186v1",
+    "summary": "We show that edge modes at the cosmological horizon of de Sitter (dS)$_3$ space are counted by the type II$_1$ trace of the double-scaled SYK (DSSYK) model. We derive this relation without assuming a duality, and identify its counterparts in sine dilaton gravity and complex Liouville string. Dividing a Cauchy slice at the horizon requires edge modes, namely the location and Lorentz frame of the entangling surface. The corner symmetry algebra of their zero modes is U$_q(\\mathfrak{sl}_2)$ with $q=e^{-4πG_N}$, whose Casimir corresponds to the DSSYK Hamiltonian. Chord states are neutral under this algebra, unlike edge modes, whose density is fixed by cyclicity of the trace with matter. Positive masses at static-patch centers make boosts at the horizon discrete. This constrains states of a slice glued from two subregions, so the edge-mode entropy deviates from the Gibbons-Hawking value at order $1/G_N$. When matter separates two horizons, the semiclassical subregion entropy is the smaller of their edge-mode entropies. When matter excitations scatter, zero modes produce, at order $G_N$, anti-scrambling of operators dressed to a static-patch observer. Finally, we discuss the edge-mode entropy as entanglement entropy between two SYK models before ensemble averaging.",
+    "matched_terms": [
+      "entanglement entropy",
+      "scrambling",
+      "de Sitter",
+      "cosmological horizon",
+      "dSSYK",
+      "SYK",
+      "double-scaled",
+      "Liouville"
+    ],
+    "matched_authors": [],
+    "score": 0.0874,
+    "closest": {
+      "label": "$q$-deformed Weil-Petersson volumes from the spectral edge of DSSYK and supersymmetric extensions",
+      "row": "2D gravity",
+      "link": "https://arxiv.org/abs/2610.13899"
+    },
+    "issue": "2027-01-01",
+    "rank": 9
+  },
+  {
+    "id": "2612.50991v1",
+    "title": "A note on pure and mixed maximal genuine multipartite entangled states",
+    "authors": [
+      "Aditi Sen De"
+    ],
+    "categories": [
+      "quant-ph"
+    ],
+    "published": "2026-12-31",
+    "link": "https://arxiv.org/abs/2612.50991v1",
+    "summary": "We find the conditions under which multipartite pure states can achieve maximal genuine multipartite entanglement, quantified by the generalized geometric measure (GGM), for an arbitrary number of parties in arbitrary and equal local dimensions. We also prove that there exist mixed states for an arbitrary number of parties that can achieve maximal GGM, although the construction is not unique. Moreover, we observe that in our construction, the mixed state with maximal GGM has one of the local dimensions higher than the rest. We further prove that the mixed state has maximal GGM if and only if every pure state in its support has maximal GGM.",
+    "matched_terms": [
+      "multipartite entanglement",
+      "genuine multipartite"
+    ],
+    "matched_authors": [],
+    "score": 0.0806,
+    "closest": {
+      "label": "Tripartite correlation signal from multipartite entanglement of purification",
+      "row": "Multipartite signals",
+      "link": "https://arxiv.org/abs/2509.08209"
+    },
+    "issue": "2027-01-01",
+    "rank": 10
+  },
+  {
+    "id": "2612.48143v1",
+    "title": "Independent q-party information and the closed-walk structure of genuine multi-entropy in spin models",
+    "authors": [
+      "Norihiro Iizuka"
+    ],
+    "categories": [
+      "cond-mat.stat-mech",
+      "hep-th",
+      "quant-ph"
+    ],
+    "published": "2026-12-30",
+    "link": "https://arxiv.org/abs/2612.48143v1",
+    "summary": "In simple spin models, we study what information genuine multi-entropy (GM) captures beyond lower-party measures and which physical processes generate it. First, for every $q\\ge3$, we construct two $q$-qubit states that are locally unitarily equivalent under every proper grouping of the parties, yet are distinguished by both $q$-party multi-entropy and GM at every integer replica index $n\\ge2$. Both states belong to the ground-state multiplet of the ferromagnetic Heisenberg chain and can be arbitrarily close to a product state. Second, for spin systems near a polarized product state with interactions odd under local parity at both endpoints, we show that only closed walks visiting every party can contribute to GM. In the transverse-field Ising model at $n=2$, the Gaussian spin-wave approximation exactly reproduces the contribution to GM from a single traversal of any simple cycle. On a square, the hard-core constraint first violates the Gaussian identity $\\mathrm{GM}_2^{(4)}(1/12)=0$ at sixth order.",
+    "matched_terms": [
+      "multi-entropy"
+    ],
+    "matched_authors": [
+      "Iizuka"
+    ],
+    "score": 0.0787,
+    "closest": {
+      "label": "Mixed-state extension of the holographic signal inequality",
+      "row": "Multipartite signals",
+      "link": "https://arxiv.org/abs/2605.26617"
+    },
+    "issue": "2027-01-01",
+    "rank": 11
+  },
+  {
+    "id": "2612.47222v1",
+    "title": "Bootstrapping BFSS at finite and infinite $N$",
+    "authors": [
+      "Kabir Bajaj",
+      "Vasiliy Dommes",
+      "Henry W. Lin",
+      "David Simmons-Duffin",
+      "Zechuan Zheng"
+    ],
+    "categories": [
+      "hep-th"
+    ],
+    "published": "2026-12-29",
+    "link": "https://arxiv.org/abs/2612.47222v1",
+    "summary": "We develop the quantum matrix bootstrap for the BFSS matrix model with gauge group SU($N$). We study the ground state of the model at both finite and infinite $N$. For $N=2$ and $N=3$ we find an island in the allowed region of simple correlation functions. At higher levels in the bootstrap, these islands shrink rapidly, giving precise determinations of expectation values of multi-trace operators. At infinite $N$, we find a peninsula up to level 13 and argue that the peninsula persists at arbitrary level due to the Coulomb branch of the model. To achieve bounds at these levels, we find it essential to systematize the necessary group theory. At infinite $N$ we also study the adjoint gaps as a function of SO(9) angular momentum. We find a class of spinning string solutions in the Type IIA background that carry large angular momentum; these solutions give predictions for the adjoint gap for large SO(9) irreps. Along the way, we study the ground state of other models with less supersymmetry. In some cases, the bootstrap constraints are strong enough to rule out the existence of a normalizable bound state with $E=0$.",
+    "matched_terms": [
+      "island",
+      "matrix model"
+    ],
+    "matched_authors": [],
+    "score": 0.0774,
+    "closest": {
+      "label": "Quantum information bootstrap (ongoing)",
+      "row": "",
+      "link": null
+    },
+    "issue": "2027-01-01",
+    "rank": 12
+  },
+  {
+    "id": "2612.45886v1",
+    "title": "Multipartite entanglement in holographic quenches: formation, saturation and history dependence",
+    "authors": [
+      "Yan Liu",
+      "Ya-Wen Sun",
+      "Ren-Jie Ying",
+      "Jun-Yuan Zeng"
+    ],
+    "categories": [
+      "cond-mat.str-el",
+      "gr-qc",
+      "hep-th",
+      "quant-ph"
+    ],
+    "published": "2026-12-29",
+    "link": "https://arxiv.org/abs/2612.45886v1",
+    "summary": "We study the dynamics of multipartite entanglement following global quenches in a holographic CFT on a spatial circle, described by one-sided AdS$_3$-Vaidya collapse. For an instantaneous quench, both genuine multi-entropy (GM) and the Markov gap initially grow as $t^4$, in contrast to the $t^2$ growth of ordinary entanglement entropy. Depending on the partition geometry, both quantities can continue to evolve after all ordinary entanglement entropies have saturated. For an equal tripartition in the large-system limit at fixed final temperature, GM develops an extensive contribution only after ordinary entropy saturation, and its saturation time is asymptotically at least $3/2$ times that of ordinary entanglement entropy. For short finite-duration quenches with the same final energy, we further show that GM can distinguish different energy-injection histories even after all ordinary entanglement entropies have saturated at history-independent values. Nevertheless, within the symmetric radial regime, the full time evolution of GM on this plateau encodes only two independent nonlinear functionals of the injection history. Our results reveal distinct time scales for the formation of bipartite and multipartite entanglement and establish both the sensitivity and the limitations of multipartite entanglement as a probe of nonequilibrium dynamics.",
+    "matched_terms": [
+      "entanglement entropy",
+      "multipartite entanglement",
+      "multi-entropy",
+      "Markov gap"
+    ],
+    "matched_authors": [],
+    "score": 0.0771,
+    "closest": {
+      "label": "Tripartite correlation signal from multipartite entanglement of purification",
+      "row": "Multipartite signals",
+      "link": "https://arxiv.org/abs/2509.08209"
+    },
+    "issue": "2027-01-01",
+    "rank": 13
+  },
+  {
+    "id": "2612.50491v1",
+    "title": "Nonperturbative topological recursion, all flux topological vertex, and ADKMV conjecture for toric Calabi-Yau 3-orbifolds",
+    "authors": [
+      "Jinghao Yu",
+      "Zhengyu Zong"
+    ],
+    "categories": [
+      "math-ph",
+      "math.AG"
+    ],
+    "published": "2026-12-31",
+    "link": "https://arxiv.org/abs/2612.50491v1",
+    "summary": "We identify the all-flux total partition function with nonperturbative topological recursion for a smooth semi-projective toric Calabi-Yau threefold with multiple outer Aganagic-Vafa branes. As an application, we prove the ADKMV integrability conjecture for toric Calabi-Yau 3-orbifolds by relating the partition function of the open Gromov-Witten invariants with the all-flux total partition function of its crepant resolution. In this process, one important ingredient is the Crepant Transformation Conjecture for toric Calabi-Yau 3-orbifolds.",
+    "matched_terms": [
+      "topological recursion",
+      "Gromov-Witten",
+      "Calabi-Yau"
+    ],
+    "matched_authors": [],
+    "score": 0.0719,
+    "closest": {
+      "label": "A framework for generalizing toric inequalities for holographic entanglement entropy",
+      "row": "Entropy cone",
+      "link": "https://arxiv.org/abs/2408.04741"
+    },
+    "issue": "2027-01-01",
+    "rank": 14
+  },
+  {
+    "id": "2612.47227v1",
+    "title": "The Baker-Coon-Romans amplitude from double-scaled SYK",
+    "authors": [
+      "Nava Gaddam",
+      "Shradha Ramakrishnan"
+    ],
+    "categories": [
+      "hep-th"
+    ],
+    "published": "2026-12-29",
+    "link": "https://arxiv.org/abs/2612.47227v1",
+    "summary": "The Baker-Coon-Romans (BCR) amplitudes deform the tree amplitudes of the open string: the gaps between the masses of the resonances form a geometric sequence with ratio $Q > 1$, while dual resonance and factorisation hold for any number of particles. No worldsheet theory is known for them. We show that every BCR amplitude that is known to factorise is an observable of the double-scaled SYK model: the $N$-point amplitudes with $Q > 1$ and the four-point amplitude with $0 < Q < 1$. The averaged trace of $N$ operators that prepare coherent states of chords, which are end-of-the-world branes in the gravitational description, is a sum over chord diagrams. Once the chords between neighbouring operators are factored out, this sum is the $N$-point amplitude with $Q = 1/q$, where $q$ is the weight of a crossing of two chords. A planar channel is the set of chords between two of the operators, the integer that the amplitude assigns to it is their number, and two channels that cannot appear in the same tree diagram are two sets of chords that cross. A single Hamiltonian suffices at four and five points, and several SYK operators with correlated couplings give the amplitude for every $N$. Poles arise when the number of chords in a channel grows without bound, and at the level $r$ at most $r$ chords cross the channel, which makes the residue a polynomial. For $q \\rightarrow 0$ we recover the tree amplitudes of a scalar field theory. At $q = 1$, where the model reduces to JT gravity, the four- and five-point amplitudes of the string are integrals of brane wavefunctions over the density of states. The four-point amplitude with $0 < Q < 1$ is a trace with two further operators. The amplitudes are not unitary as scattering amplitudes, but they arise as traces in a unitary quantum mechanics and not from a scattering process.",
+    "matched_terms": [
+      "SYK",
+      "JT gravity",
+      "double-scaled",
+      "end-of-the-world brane",
+      "scattering amplitude"
+    ],
+    "matched_authors": [],
+    "score": 0.0714,
+    "closest": {
+      "label": "A discrete analogue of $\\mathscr{N}=2$ super Weil-Petersson volumes",
+      "row": "2D gravity",
+      "link": "https://arxiv.org/abs/2610.13667"
+    },
+    "issue": "2027-01-01",
+    "rank": 15
+  },
+  {
+    "id": "2612.48678v1",
+    "title": "Trading magic for measurements in quantum error correction",
+    "authors": [
+      "Zhenhuan Liu",
+      "Boren Gu",
+      "Zi-Wen Liu"
+    ],
+    "categories": [
+      "quant-ph"
+    ],
+    "published": "2026-12-30",
+    "link": "https://arxiv.org/abs/2612.48678v1",
+    "summary": "Quantum error correction relies on measurements to extract error syndromes, yet they can incur substantial noise and latency on realistic physical platforms. We show that magic gates can reduce the number of measurements by enabling coherent evaluation of nonlinear correction rules, but a fundamental tradeoff limits how many measurements a given amount of magic can replace. For any $[\\![n,k,d]\\!]$ stabilizer code, exact recovery at the full correction radius requires $M+T=Ω(d)$, where $M$ and $T$ denote the worst-case counts of binary Pauli measurements and elementary magic gates, respectively. This bound holds even when the two types of operations are interleaved adaptively. A stronger $Ω(d+k)$ lower bound applies to $T$ alone when few measurements are used and to $M+T$ at any measurement budget when both resources have constant effective weight. Motivated by this tradeoff, we define the recovery complexity of a stabilizer code as the minimum of $M+T$ over all exact decoders. For constant-rate codes with $d\\geq5$, the parameters $n$, $k$, and $d$ fully determine how the recovery complexity scales. At vanishing rate, however, we construct different families of codes sharing the parameters $[\\![d^2,1,d]\\!]$ in which varying the code structure alone yields every scaling from $Θ(d)$ to $Θ(d\\log d)$. These results connect the resource theory of magic to quantum error correction by quantifying the cost of replacing classical feedback with coherent control.",
+    "matched_terms": [
+      "quantum error correction",
+      "stabilizer code"
+    ],
+    "matched_authors": [],
+    "score": 0.0695,
+    "closest": {
+      "label": "Code properties of the holographic Sierpinski triangle",
+      "row": "Bulk reconstruction",
+      "link": "https://arxiv.org/abs/2203.01379"
+    },
+    "issue": "2027-01-01",
+    "rank": 16
+  },
+  {
+    "id": "2612.49653v1",
+    "title": "The Landscape of Rational Conformal Field Theories I: Bootstrapping Characters",
+    "authors": [
+      "Yu-Ping Wang",
+      "Yu-tin Huang",
+      "Sungjay Lee"
+    ],
+    "categories": [
+      "hep-th"
+    ],
+    "published": "2026-12-31",
+    "link": "https://arxiv.org/abs/2612.49653v1",
+    "summary": "We explore the landscape of unitary two-dimensional rational conformal field theories by enumerating character vectors at fixed central charge and modular data. Semidefinite bounds on low-lying degeneracies and the Riemann--Hilbert reconstruction reduce the spectral bootstrap to a finite enumeration of integer points. An exact construction from Eisenstein series gives a finite test of the reconstructed fundamental matrix. Modular covariance of the second moments of charges further constrains the current algebra, generalizing Schellekens' relation to theories with multiple characters. Requiring these moments to be integral tests whether the states can form representations of the proposed current algebra. We survey ranks two through twelve for $1<c<24$. Of the $542$ sets of modular data at $1<c\\le8$, $107$ admit no candidate character. Increasing the central charge by eight yields candidates for all $107$, with proposed vertex operator algebra (VOA) realizations for $84$. We complete the enumeration of admissible characters in both higher windows, $8<c<16$ and $16\\le c<24$. In Part~II~\\cite{VOAClassification:2026}, we exclude ten of the $596$ candidates at $1<c\\le8$ that pass the partner tests and construct VOAs for the remaining $586$, including examples associated with twisted Haagerup--Izumi categories. Some constructions require additional hypotheses. Assuming the proposed identifications hold, the catalogue matches and their tensor products with the holomorphic $(E_8)_1$ theory together account for at least $6{,}020$ inequivalent character vectors on at least $581$ of the $613$ modular data at $16\\le c<24$. The catalogue is available at https://voawiki.org",
+    "matched_terms": [
+      "operator algebra"
+    ],
+    "matched_authors": [],
+    "score": 0.0674,
+    "closest": {
+      "label": "Structure constants in conformal field theories from entanglement bootstrap",
+      "row": "",
+      "link": "https://arxiv.org/abs/2612.29315"
+    },
+    "issue": "2027-01-01",
+    "rank": 17
+  },
+  {
+    "id": "2612.42170v1",
+    "title": "Bootstrapping Lattice Yang-Mills Theory in Hamiltonian Formalism",
+    "authors": [
+      "Xizhe Liu",
+      "Changqi Wu",
+      "Gang Yang"
+    ],
+    "categories": [
+      "hep-th"
+    ],
+    "published": "2026-12-25",
+    "link": "https://arxiv.org/abs/2612.42170v1",
+    "summary": "We develop a systematic bootstrap framework for lattice Yang-Mills theory in the Hamiltonian formalism. Working directly on the infinite spatial lattice without truncating the local Hilbert space, we combine Hamiltonian loop equations and Gauss-law constraints with positivity conditions, including ground-state and spatial reflection positivity. A key ingredient is a set of reduction identities that leave only loop operators with an even number of electric-field insertions as independent bootstrap variables. We benchmark the method against exactly solvable single-plaquette models, obtaining high-precision results for both ground-state and lowest excited-state energies. For (2+1)-dimensional U(1) and SU(2) lattice gauge theories, we obtain rigorous lower and upper bounds on the ground-state energy density--with tight lower bounds across all couplings--as well as upper bounds on the nearest-neighbor static-charge potential and the mass gap. The framework extends naturally to higher dimensions and general gauge groups.",
+    "matched_terms": [
+      "Yang-Mills"
+    ],
+    "matched_authors": [],
+    "score": 0.0674,
+    "closest": {
+      "label": "Quantum information bootstrap (ongoing)",
+      "row": "",
+      "link": null
+    },
+    "issue": "2027-01-01",
+    "rank": 18
+  },
+  {
+    "id": "2612.41979v1",
+    "title": "Towards Reliable Bosonic Quantum Error Correction: A Theory of Code Reliability",
+    "authors": [
+      "Yuan-De Jin",
+      "Ze-Qun Pan",
+      "Wen-Long Ma"
+    ],
+    "categories": [
+      "quant-ph"
+    ],
+    "published": "2026-12-25",
+    "link": "https://arxiv.org/abs/2612.41979v1",
+    "summary": "Bosonic quantum error correction (QEC) has reached the break-even point, yet a quantitative measure that directly connects the code structure and noise model to the logical lifetime in repeated QEC cycles is still lacking. Here we develop a reliability theory for bosonic QEC codes, where the reliability of a quantum memory is defined as the total weight of the quantum trajectories that remain in a survival subspace at all monitoring times. Under frequent monitoring, the reliability is governed by quantum Zeno dynamics and decomposes into the decay modes of the noise generator projected onto the survival subspace, which is spanned by the encoded state and its correctable error words. For a bosonic code correcting up to $K$ excitation losses, we analytically show that the unreliability agrees with the process infidelity of a single QEC cycle to leading order, both given by the probability of losing $K+1$ excitations. Under repetitive QEC, the reliability bounds the normalized process fidelity from below and directly gives the logical lifetime when the fidelity decay is single-exponential. We numerically demonstrate these relations for rotation-symmetric bosonic codes, with the unencoded physical qubit as a benchmark.",
+    "matched_terms": [
+      "quantum error correction",
+      "quantum memory"
+    ],
+    "matched_authors": [],
+    "score": 0.0664,
+    "closest": {
+      "label": "Code properties of the holographic Sierpinski triangle",
+      "row": "Bulk reconstruction",
+      "link": "https://arxiv.org/abs/2203.01379"
+    },
+    "issue": "2027-01-01",
+    "rank": 19
+  },
+  {
+    "id": "2612.49215v1",
+    "title": "Why 2D topological phases are classified by anyons, up to invertible states",
+    "authors": [
+      "Isaac Kim",
+      "Alexei Kitaev",
+      "Milo Moses",
+      "Daniel Ranard"
+    ],
+    "categories": [
+      "quant-ph"
+    ],
+    "published": "2026-12-30",
+    "link": "https://arxiv.org/abs/2612.49215v1",
+    "summary": "In this paper we argue that any two topological states with the same anyon content are circuit-equivalent, up to stacking with an invertible state. Our proofs take place in a circuit-invariant version of the entanglement bootstrap formalism. A key technical ingredient in our proof is the introduction of a coarse-graining procedure which uses a constant-depth circuit of local quantum channels to take a generic point in a topological phase to a mixed-state fixed point model.",
+    "matched_terms": [
+      "anyons"
+    ],
+    "matched_authors": [
+      "Kitaev"
+    ],
+    "score": 0.0659,
+    "closest": {
+      "label": "Quantum information bootstrap (ongoing)",
+      "row": "",
+      "link": null
+    },
+    "issue": "2027-01-01",
+    "rank": 20
+  },
+  {
+    "id": "2612.45979v1",
+    "title": "Topological Recursion, Crepant Transformation Conjecture, and Holomorphic Anomaly Equations",
+    "authors": [
+      "Bohan Fang",
+      "Chiu-Chu Melissa Liu",
+      "Song Yu",
+      "Zhengyu Zong"
+    ],
+    "categories": [
+      "math.AG"
+    ],
+    "published": "2026-12-29",
+    "link": "https://arxiv.org/abs/2612.45979v1",
+    "summary": "We prove two structural results on the higher-genus Gromov-Witten theory of toric Calabi-Yau 3-orbifolds: the all-genus Crepant Transformation Conjecture and the Bershadsky-Cecotti-Ooguri-Vafa holomorphic anomaly equations. We establish both results for the closed theory, the primary theory, the equivariant descendant theory with integral structures, and the open theory relative to Aganagic-Vafa branes. Our proofs are based on the all-genus mirror symmetry for the different types of Gromov-Witten theories via the higher-genus B-model provided by the Chekhov-Eynard-Orantin topological recursion on the mirror curve. Along the way, we formulate and prove the all-genus primary mirror theorem that relates the Gromov-Witten potentials with primary insertions to period integrals of the topological recursion invariants.",
+    "matched_terms": [
+      "topological recursion",
+      "Eynard-Orantin",
+      "Gromov-Witten",
+      "Calabi-Yau"
+    ],
+    "matched_authors": [],
+    "score": 0.0657,
+    "closest": {
+      "label": "A discrete analogue of $\\mathscr{N}=2$ super Weil-Petersson volumes",
+      "row": "2D gravity",
+      "link": "https://arxiv.org/abs/2610.13667"
+    },
+    "issue": "2027-01-01",
+    "rank": 21
+  },
+  {
+    "id": "2612.46791v1",
+    "title": "Entanglement of Black Hole States in Quantum Spin Chains",
+    "authors": [
+      "Emil Hedegaard",
+      "Charlotte Kristjansen",
+      "Konstantin Zarembo"
+    ],
+    "categories": [
+      "cond-mat.stat-mech",
+      "hep-th"
+    ],
+    "published": "2026-12-29",
+    "link": "https://arxiv.org/abs/2612.46791v1",
+    "summary": "We investigate the complexity and thermal properties of the black hole state of the integrable SO(6) spin chain which encodes thermal one-point functions in holography. In particular, we prove that the state's Rényi entropy has a phase transition as a function of the Rényi index where its behavior changes from volume scaling to at most logarithmic scaling. We furthermore prove a lower bound on the average energy density of the state, and we calculate, in a saddle point approximation, the emptiness formation probability of the state in the infinite temperature ensemble. Finally, we study the Krylov complexity of the state. In a parallel line of investigation we carry out an analysis for the black hole state of the integrable SU(2) spin chain and point out similarities and differences between the two cases. In both cases, where relevant, we compare the results to results obtained in a chaotic version of the spin chain.",
+    "matched_terms": [
+      "Renyi"
+    ],
+    "matched_authors": [],
+    "score": 0.0654,
+    "closest": {
+      "label": "Revisiting holographic codes with fractallike boundary erasures",
+      "row": "Bulk reconstruction",
+      "link": "https://arxiv.org/abs/2411.02825"
+    },
+    "issue": "2027-01-01",
+    "rank": 22
+  },
+  {
+    "id": "2612.51149v1",
+    "title": "Bootstrapping 2d unitary rational CFTs",
+    "authors": [
+      "Ning Su"
+    ],
+    "categories": [
+      "hep-th",
+      "math-ph"
+    ],
+    "published": "2026-12-31",
+    "link": "https://arxiv.org/abs/2612.51149v1",
+    "summary": "We study the reconstruction program for two-dimensional unitary rational conformal field theories. A key step is to find all possible chiral partition functions for given modular matrices $S$, $T$ and central charge $c$. We develop a numerical bootstrap method for this problem, including an integer scan algorithm that systematically imposes the integrality condition on the coefficients of the partition functions. The method works even for modular data of high rank. We apply it to modular data of rank 11 and 12 for which no realization was known. For the rank 11 modular data at $c=32/5$ we find exactly two partition functions, and we construct a chiral algebra that realizes one of them, as a coset of $SU(3)_1\\times(E_7)_1$.",
+    "matched_terms": [],
+    "matched_authors": [],
+    "score": 0.0652,
+    "closest": {
+      "label": "Structure constants in conformal field theories from entanglement bootstrap",
+      "row": "",
+      "link": "https://arxiv.org/abs/2612.29315"
+    },
+    "issue": "2027-01-01",
+    "rank": 23
+  },
+  {
+    "id": "2612.49185v1",
+    "title": "Towards a Complete Solution of $\\mathcal{N}=2$ Supersymmetric Double-Scaled SYK with Matter",
+    "authors": [
+      "Jiuci Xu"
+    ],
+    "categories": [
+      "hep-th"
+    ],
+    "published": "2026-12-30",
+    "link": "https://arxiv.org/abs/2612.49185v1",
+    "summary": "The $\\mathcal N=2$ double-scaled SYK model with matter offers a tractable setting for studying BPS black hole microstates. We show that the Hilbert space for any fixed sequence of neutral matter insertions decomposes into a direct sum of one-particle sectors. For a single neutral insertion, we determine the exact joint spectrum of the left and right boundary Hamiltonians. In addition to the fully BPS ground state and the continuum with $E_L,E_R>0$, we find families of half-BPS states with zero energy on one boundary and a gapped continuum on the other. Using an auxiliary $\\mathcal N=2$ quantum mechanics, we derive the fully BPS and half-BPS spectral weights and compute exact two-point and crossed four-point functions with BPS and finite-energy boundary conditions. We use these correlators to study adiabatic transport of BPS states in coupling space. Although generic neutral matter insertions break supersymmetry, we construct supersymmetry-preserving deformations with the same transition amplitudes between BPS states and the continuum. The half-BPS states encode these amplitudes and allow us to compute the exact second moment of the non-Abelian Berry curvature per BPS state. In the Schwarzian limit, we construct a unitary map matching both boundary Hamiltonians and the length operator in the scalar one-particle sector to their counterparts in $\\mathcal N=2$ Jackiw--Teitelboim supergravity coupled to matter. We predict the curvature moment on the super-JT disk for two independent, normalized neutral operators. Motivated by exactly marginal deformations of $\\mathcal N=4$ super Yang--Mills theory, we consider two operators of infrared dimension one. Near the edge of the BPS window, the curvature moment is dominated by excitations at the gap scale and grows as the inverse cube of the gap for any fixed positive operator dimensions.",
+    "matched_terms": [
+      "microstate",
+      "SYK",
+      "Schwarzian",
+      "double-scaled"
+    ],
+    "matched_authors": [],
+    "score": 0.0647,
+    "closest": {
+      "label": "$q$-deformed Weil-Petersson volumes from the spectral edge of DSSYK and supersymmetric extensions",
+      "row": "2D gravity",
+      "link": "https://arxiv.org/abs/2610.13899"
+    },
+    "issue": "2027-01-01",
+    "rank": 24
+  },
+  {
+    "id": "2612.44523v1",
+    "title": "Krylov complexity runs late. Part I. The wormhole of double-scaled SYK",
+    "authors": [
+      "Ajit Prasad Mahapatra",
+      "Abhishek Chowdhury"
+    ],
+    "categories": [
+      "hep-th",
+      "math-ph",
+      "quant-ph"
+    ],
+    "published": "2026-12-28",
+    "link": "https://arxiv.org/abs/2612.44523v1",
+    "summary": "Krylov complexity is the mean position of a quantum state on the chain that a time-independent Hamiltonian generates from the initial state. When the hoppings along the chain level off fast enough, the complexity grows at late times as $K(t)=vt+Δ+o(1)$, where $v$ is the group velocity of the distant chain averaged over the energies of the state. We ask what fixes the constant $Δ$ and what the constant measures. The first sites, where the hoppings still change, act as a soft wall. A reflected packet crosses the wall twice and a state launched from the first site only once, so each energy component falls behind free motion by half the distance that belongs to the Wigner time delay of a reflection. This lag follows from the energy distribution of the state by a dispersion relation, and $Δ$ is minus the average lag. In double-scaled SYK the position on the chain of the infinite-temperature state is proportional to the length of the wormhole between the two sides of a black hole. The phase of a $q$-Gamma function gives the late-time constant of this length exactly, at every coupling and temperature, and in the limit of Jackiw-Teitelboim gravity the lag is that of a particle leaving an exponential wall. The loop expansion diverges, and for a cold wormhole even the best partial sum misses the constant by order one. The mean of the two Borel sums, above and below the positive axis, is still exact, up to exponentially small terms at low temperature. The constant shows where complexity and length differ. The complexity of a thermal state stays $β|\\langle H\\rangle|/2$ sites behind the state's position on the chain that gives the length, with the energy measured from the centre of the band, and in the Jackiw-Teitelboim limit the difference grows without bound in time. A relation between complexity and geometry therefore has to specify the reference state.",
+    "matched_terms": [
+      "wormhole",
+      "SYK",
+      "Jackiw-Teitelboim",
+      "double-scaled"
+    ],
+    "matched_authors": [],
+    "score": 0.0636,
+    "closest": {
+      "label": "$q$-deformed Weil-Petersson volumes from the spectral edge of DSSYK and supersymmetric extensions",
+      "row": "2D gravity",
+      "link": "https://arxiv.org/abs/2610.13899"
+    },
+    "issue": "2027-01-01",
+    "rank": 25
+  },
+  {
+    "id": "2612.50949v1",
+    "title": "AdS/CFT and Holographic Renormalization at Loop Order",
+    "authors": [
+      "Ernesto Bianchi",
+      "Iván Muñoz",
+      "Kostas Skenderis"
+    ],
+    "categories": [
+      "hep-th",
+      "math-ph"
+    ],
+    "published": "2026-12-31",
+    "link": "https://arxiv.org/abs/2612.50949v1",
+    "summary": "We develop a systematic framework for holographic renormalization at loop order, treating both ultraviolet divergences at coincident bulk points and infrared divergences associated with the infinite volume of AdS. The loop-level AdS/CFT dictionary is formulated in terms of the renormalized on-shell bulk 1PI effective action as a functional of the boundary conditions. We discuss an AdS-invariant geodesic point-splitting regulator, the renormalization of the bulk parameters and boundary sources, and the boundary counterterms. We develop a position-space method for computing bulk integrals that makes full use of AdS isometries, obtaining explicit expressions for a number of loop integrals. We apply this framework to scalar $Φ^4$ theory with Dirichlet boundary conditions in AdS$_{d+1}$, computing the renormalized two-point function to two-loop order and the connected four-point function to one-loop order for $d<7$ and $Δ>d/2$. The scheme-dependence (finite counterterms) is fixed by prescribing the physical conformal dimensions of the dual operator and its lowest scalar double-trace operator. In two explicit examples, in AdS$_4$ and AdS$_5$, we extract anomalous dimensions and OPE coefficients of leading-twist double-trace operators, obtaining results expressed in terms of physical CFT data.",
+    "matched_terms": [
+      "AdS/CFT",
+      "dS/CFT",
+      "OPE coefficient"
+    ],
+    "matched_authors": [],
+    "score": 0.0629,
+    "closest": {
+      "label": "Subregion duality, wedge classification and no global symmetries in AdS/CFT",
+      "row": "Bulk reconstruction",
+      "link": "https://arxiv.org/abs/2408.04016"
+    },
+    "issue": "2027-01-01",
+    "rank": 26
+  },
+  {
+    "id": "2612.48802v1",
+    "title": "Towards Units of Multipartite Nonlocality",
+    "authors": [
+      "Hafiza Rumlah Amer",
+      "Amin Shiraz Gilani",
+      "Peter Høyer",
+      "Jibran Rashid"
+    ],
+    "categories": [
+      "quant-ph"
+    ],
+    "published": "2026-12-30",
+    "link": "https://arxiv.org/abs/2612.48802v1",
+    "summary": "Characterizing the strength of multipartite nonlocal correlations requires distinguishing between different types of multipartite nonlocality. One approach is to find the best protocol that simulates a nonlocal correlation and then quantify the resource used by the protocol. We construct a provably optimal nonadaptive protocol to simulate an $n$-partite \\textsf{THRESHOLD} box by $n$ spatially separated players who share boxes that are at most $(n-1)$-partite. Intuitively, the \\textsf{AND} function with threshold $t=n$ is the easiest to simulate, while \\textsf{MAJORITY} with $t=n/2$ is the hardest. However, we find that the simulation error peaks at threshold $t=(2-\\sqrt{2})\\,n \\approx 0.586\\,n$, where $ε$ approaches $3-2\\sqrt{2} \\approx 0.172$. This suggests a possible application in the search for principles that bound quantum nonlocality via trivial communication complexity by using $t=(2-\\sqrt{2})\\,n$ rather than $n/2$. Finally, the limited set of boxes used in our protocol may serve as a stepping stone towards identifying a universal gate set to simulate multipartite nonlocality.",
+    "matched_terms": [],
+    "matched_authors": [],
+    "score": 0.0598,
+    "closest": {
+      "label": "Tripartite correlation signal from multipartite entanglement of purification",
+      "row": "Multipartite signals",
+      "link": "https://arxiv.org/abs/2509.08209"
+    },
+    "issue": "2027-01-01",
+    "rank": 27
+  },
+  {
+    "id": "2612.49180v1",
+    "title": "Anomaly Bounds on Central Charge in Quantum Spin Chains",
+    "authors": [
+      "Ryohei Kobayashi",
+      "Maissam Barkeshli"
+    ],
+    "categories": [
+      "cond-mat.str-el",
+      "hep-th",
+      "math-ph",
+      "quant-ph"
+    ],
+    "published": "2026-12-30",
+    "link": "https://arxiv.org/abs/2612.49180v1",
+    "summary": "The Lieb-Schultz-Mattis (LSM) theorem forces a one-dimensional spin chain to remain gapless when its symmetries are unbroken. We show that the LSM anomaly places a lower bound on the central charge of a rational conformal field theory (CFT) describing the symmetric gapless state. We consider a translation-invariant spin chain with onsite $\\mathbb Z_n\\times\\mathbb Z_n$ symmetry with a primitive projective representation per unit cell. For $n$ a prime power, we prove that a unitary rational CFT matching this anomaly with a unique vacuum must satisfy $c\\ge n-1$. When $n=2$, this bound applies to generic unitary CFTs without the assumption of rationality. The proof combines anomaly-enforced degeneracies in twisted sectors with the modular properties of CFT characters. The $SU(n)_1$ Wess-Zumino-Witten theory saturates the bound. We also derive central charge bounds for more general finite-group anomalies that enforce multiplets in twisted sectors.",
+    "matched_terms": [
+      "conformal field theory"
+    ],
+    "matched_authors": [],
+    "score": 0.0585,
+    "closest": {
+      "label": "Structure constants in conformal field theories from entanglement bootstrap",
+      "row": "",
+      "link": "https://arxiv.org/abs/2612.29315"
+    },
+    "issue": "2027-01-01",
+    "rank": 28
+  },
+  {
+    "id": "2612.49655v1",
+    "title": "The Landscape of Rational Conformal Field Theories II: Constructing VOAs",
+    "authors": [
+      "Yu-Ping Wang",
+      "Yu-tin Huang",
+      "Sungjay Lee"
+    ],
+    "categories": [
+      "hep-th"
+    ],
+    "published": "2026-12-31",
+    "link": "https://arxiv.org/abs/2612.49655v1",
+    "summary": "The chiral algebra of a rational conformal field theory is described by a vertex operator algebra (VOA). To map the landscape of these theories, we therefore ask which unitary rational VOAs exist when the central charge $c$ and the number $r$ of irreducible modules are small. In Part I we listed the possible characters of such VOAs, using modular invariance and the fact that characters count states. For $1<c\\le8$ and $2\\le r\\le12$ this gave $596$ candidates. We exclude ten candidates and establish $468$ realizations without additional hypotheses. For the remaining $118$, our constructions rely on additional hypotheses to establish rationality or identify the characters. The main hypothesis is the completeness of the Anyon Atlas. We count character vectors, allowing distinct VOAs to realize the same vector. For $574$ of the candidates we obtain the VOA from affine, lattice and Virasoro VOAs by well-known constructions: tensor products, extensions, orbifolds and commutants. For the remaining twelve we found no such construction, and we call their VOAs exotic. Several have the modular data of categories related to the Haagerup subfactor. We use fusion to establish unitarity even for modules that do not occur in the ambient lattice theory. Nine of the twelve are subalgebras of lattice VOAs with the same central charge. One of these nine, which realizes the Drinfeld center of the Haagerup category itself, was found recently by other authors. We construct the other eight, seven from explicit generators and one as an orbifold. The last three do not lie in any lattice VOA with the same central charge, and we construct them as commutants in the lattice VOA of $E_8\\oplus E_8$. The accompanying website, https://voawiki.org, will catalogue the modular data, the characters and the identified VOAs.",
+    "matched_terms": [
+      "Virasoro",
+      "modular invariance",
+      "subfactor",
+      "operator algebra",
+      "conformal field theory"
+    ],
+    "matched_authors": [],
+    "score": 0.058,
+    "closest": {
+      "label": "Structure constants in conformal field theories from entanglement bootstrap",
+      "row": "",
+      "link": "https://arxiv.org/abs/2612.29315"
+    },
+    "issue": "2027-01-01",
+    "rank": 29
+  },
+  {
+    "id": "2612.49184v1",
+    "title": "Quantum Magic and Multipartite Entanglement in Cosmology: From Gluons and Gravitons to Qubits",
+    "authors": [
+      "Jinwei Chu",
+      "Savan Kharel"
+    ],
+    "categories": [
+      "gr-qc",
+      "hep-th",
+      "quant-ph"
+    ],
+    "published": "2026-12-30",
+    "link": "https://arxiv.org/abs/2612.49184v1",
+    "summary": "Interactions in the early universe leave an imprint on the helicities of the fluctuations they produce. We develop a framework for reading this imprint with tools from quantum information theory. At fixed momenta, the tree-level Wavefunction of the Universe in de Sitter space assigns to three gluons or three gravitons a three-qubit state. We analyze this state across all momentum triangles using two complementary diagnostics: the phase-invariant order-two stabilizer Rényi entropy $\\widetilde{M}_2$ (magic) and the order-two tripartite Rényi multi-entropy $S_2^{(3)}$ (entanglement). For Yang-Mills theory and Einstein gravity, we derive closed-form expressions for both quantities and characterize their values on the equilateral triangle, their soft and folded limits, and their extrema, revealing distinct kinematic landscapes for magic and entanglement. Adding the parity-even Weyl-cubed ($W^3$) interaction to Einstein gravity sharpens this separation: reversing the sign of the interfering all-equal-helicity amplitude leaves $\\widetilde{M}_2$ symmetric about exact cancellation, whereas $S_2^{(3)}$ breaks this symmetry. On the equilateral triangle, $S_2^{(3)}$ consequently resolves two equal-magic minima into a product state ($S_2^{(3)}=0$) and a state locally equivalent to the GHZ state ($S_2^{(3)}=\\frac{3}{2}\\ln 2$), before reaching a state locally equivalent to the $W$ state ($S_2^{(3)}=\\ln 3$, the sharp upper bound we prove for every pure three-qubit state).",
+    "matched_terms": [
+      "multipartite entanglement",
+      "multi-entropy",
+      "Renyi",
+      "de Sitter",
+      "Yang-Mills",
+      "stabilizer Renyi"
+    ],
+    "matched_authors": [],
+    "score": 0.0579,
+    "closest": {
+      "label": "Tripartite correlation signal from multipartite entanglement of purification",
+      "row": "Multipartite signals",
+      "link": "https://arxiv.org/abs/2509.08209"
+    },
+    "issue": "2027-01-01",
+    "rank": 30
+  },
+  {
+    "id": "2612.51186v1",
+    "title": "On the Weak Gravity Conjecture in AdS$_5$/CFT$_4$",
+    "authors": [
+      "Sunjin Choi",
+      "Byoungyoon Park"
+    ],
+    "categories": [
+      "hep-th"
+    ],
+    "published": "2026-12-31",
+    "link": "https://arxiv.org/abs/2612.51186v1",
+    "summary": "We study the Weak Gravity Conjecture (WGC) in AdS$_5$/CFT$_4$, focusing on its implications for multi-charge systems. We analyze matter-coupled gauged supergravity theories that admit embeddings in string/M-theory, including $U(1)^3$-gauged supergravity. The extremality region of multi-charge black holes in charge-to-mass space is generally nonspherical and is given by the convex hull of its BPS and anti-BPS faces. Remarkably, this determines the extremality bound even for non-BPS black holes. Based on these results, we propose two universal constraints on four-dimensional $\\mathcal N=1$ holographic SCFTs that admit a large $N$ limit in which a weakly coupled Einstein gravity dual emerges. The first imposes an inequality among 't Hooft anomaly coefficients, while the second bounds the flavor-to-R-charge ratios of scalar chiral primaries in terms of these coefficients. We also discuss whether these constraints can be extended to finite $N$.",
+    "matched_terms": [
+      "weak gravity conjecture",
+      "'t Hooft"
+    ],
+    "matched_authors": [],
+    "score": 0.0571,
+    "closest": {
+      "label": "Subregion duality, wedge classification and no global symmetries in AdS/CFT",
+      "row": "Bulk reconstruction",
+      "link": "https://arxiv.org/abs/2408.04016"
+    },
+    "issue": "2027-01-01",
+    "rank": 31
+  },
+  {
+    "id": "2612.49181v1",
+    "title": "Universal work extraction for correlated quantum states on 1D spin chains",
+    "authors": [
+      "Yuichi Mori",
+      "Kaito Watanabe",
+      "Ryuji Takagi"
+    ],
+    "categories": [
+      "cond-mat.stat-mech",
+      "quant-ph"
+    ],
+    "published": "2026-12-30",
+    "link": "https://arxiv.org/abs/2612.49181v1",
+    "summary": "The maximum amount of work extracted from nonequilibrium quantum states is characterized by the Helmholtz free energy, under the critical assumption that the experimenter has an exact description of the quantum states and that the given states have no correlations. However, perfect knowledge of the input quantum states does not necessarily reflect the natural operational setting. Furthermore, in a physically realistic system, interactions between subsystems create correlations among the quantum states, making the situation difficult to analyze. In this work, we characterize the optimal extractable work for correlated states whose description is unknown. We present a work extraction protocol on a one-dimensional spin chain that achieves the extractable work universally: optimal rates of work extraction can be achieved without knowledge of the input correlated Gibbs states of translation-invariant local Hamiltonians. The protocol is based on the information-theoretic task of hypothesis testing, and as a by-product, we also prove a new quantum Sanov's theorem for the set of Gibbs states. Our work provides a way of handling beyond-i.i.d. settings with limited knowledge by enhancing the interplay between statistical mechanics and information theory.",
+    "matched_terms": [],
+    "matched_authors": [],
+    "score": 0.0566,
+    "closest": {
+      "label": "Resolvent reconstruction of minimal strings beyond KdV",
+      "row": "2D gravity",
+      "link": "https://arxiv.org/abs/2609.28964"
+    },
+    "issue": "2027-01-01",
+    "rank": 32
+  },
+  {
+    "id": "2612.47655v1",
+    "title": "Maurer-Cartan equation for the deformation of the OPE coefficients",
+    "authors": [
+      "Andrei Grekov"
+    ],
+    "categories": [
+      "math-ph"
+    ],
+    "published": "2026-12-30",
+    "link": "https://arxiv.org/abs/2612.47655v1",
+    "summary": "We use the QFT characterization by its OPE coefficients due to Stefan Hollands to describe the perturbation theory via the Maurer-Cartan equation of a certain dg-Lie algebra.",
+    "matched_terms": [
+      "OPE coefficient"
+    ],
+    "matched_authors": [],
+    "score": 0.0566,
+    "closest": {
+      "label": "Structure constants in conformal field theories from entanglement bootstrap",
+      "row": "",
+      "link": "https://arxiv.org/abs/2612.29315"
+    },
+    "issue": "2027-01-01",
+    "rank": 33
+  },
+  {
+    "id": "2612.45139v1",
+    "title": "Quantum KdV charges in Carrollian conformal field theory",
+    "authors": [
+      "Yoshiki Fukusumi",
+      "Himanshu Parihar"
+    ],
+    "categories": [
+      "cond-mat.stat-mech",
+      "cond-mat.str-el",
+      "hep-th",
+      "math-ph"
+    ],
+    "published": "2026-12-28",
+    "link": "https://arxiv.org/abs/2612.45139v1",
+    "summary": "We construct the quantum Korteweg-de Vries (KdV) charges of two-dimensional Carrollian conformal field theory whose symmetry algebra is the centrally extended BMS$_3$ algebra with superrotation current $T$ and supertranslation current $M$. Contracting the Virasoro KdV charges on the vacuum that the ultra-relativistic limit selects, we obtain a closed form expression for all spins. The resulting charges form a supertranslation tower $I^M_{2n-1}$ that is given by the classical part of the Virasoro charge transcribed to $M$, and a mixed tower $I^L_{2n-1}$, linear in $T$ which inherits genuine quantum corrections. An intrinsic construction on the BMS$_3$ cylinder reproduces this through spin six and shows that the corrections are required for commutativity. On highest-weight modules the charges are non-diagonalisable, their generalised eigenvalues are polynomial in $(h_L,h_M,c_L,c_M)$ and depend on a descendant only through its oscillator content, and resum the KdV-deformed characters into closed infinite products. The construction extends to the Carrollian $W_N$-algebras built from free fields. For $N=3$ we obtain the charges of spins $2$, $3$, $5$ and $6$ from the quantum Boussinesq hierarchy and find a one-loop term that no local lower charge can absorb, together with algebraic generalised eigenvalues whose characters nevertheless remain in closed form.",
+    "matched_terms": [
+      "Virasoro",
+      "conformal field theory",
+      "Carrollian"
+    ],
+    "matched_authors": [],
+    "score": 0.0562,
+    "closest": {
+      "label": "Resolvent reconstruction of minimal strings beyond KdV II: D series models",
+      "row": "2D gravity",
+      "link": "https://arxiv.org/abs/2611.32150"
+    },
+    "issue": "2027-01-01",
+    "rank": 34
+  },
+  {
+    "id": "2612.48358v1",
+    "title": "Fixed-Measurement Quantum Realizability in the Tripartite Bell Scenario",
+    "authors": [
+      "Xiangyu Ma",
+      "Jaeha Lee"
+    ],
+    "categories": [
+      "quant-ph"
+    ],
+    "published": "2026-12-30",
+    "link": "https://arxiv.org/abs/2612.48358v1",
+    "summary": "The physical interpretation of a full-correlation record in a Bell experiment depends on the calibrated observables used to obtain it. We determine exactly when eight three-body correlators can be reproduced by a three-qubit state under two fixed traceless dichotomic projective qubit observables per party. The existence of a compatible quantum state can be decided by checking explicit inequalities involving only the eight measured three-body correlations and the fixed measurement settings. When the two measurement directions at each party are linearly independent, this criterion is necessary and sufficient, and we explicitly construct a compatible quantum state whenever it holds. We also determine exactly whether the data can be produced by a biseparable state, thereby obtaining a direct criterion for genuine multipartite entanglement. Within the genuinely entangled region, the same data give a necessary condition for compatibility with the mixed-state W class, whose violation certifies GHZ-type entanglement. For orthogonal measurements, our results give direct bounds on the familiar Mermin and Svetlichny combinations. For nondegenerate measurements, we also determine when a product state across a given bipartition can reproduce the eight correlators. Degenerate cases reduce to lower-party tests. The calibrated measurement directions remain explicit throughout, so all conditions can be checked directly from the observed correlations.",
+    "matched_terms": [
+      "multipartite entanglement",
+      "genuine multipartite"
+    ],
+    "matched_authors": [],
+    "score": 0.0555,
+    "closest": {
+      "label": "Tripartite correlation signal from multipartite entanglement of purification",
+      "row": "Multipartite signals",
+      "link": "https://arxiv.org/abs/2509.08209"
+    },
+    "issue": "2027-01-01",
+    "rank": 35
+  },
+  {
+    "id": "2612.45257v1",
+    "title": "Partial Accessibility and Nonlocal Magic in Long-Range Spin Systems",
+    "authors": [
+      "Arkaprava Sil",
+      "Rahul Chauhan",
+      "Prasant Mallik",
+      "Ayan Sahoo",
+      "Anindita Bera",
+      "Debraj Rakshit",
+      "Sudipto Singha Roy"
+    ],
+    "categories": [
+      "cond-mat.str-el",
+      "quant-ph"
+    ],
+    "published": "2026-12-28",
+    "link": "https://arxiv.org/abs/2612.45257v1",
+    "summary": "Long-range interacting quantum systems provide a setting in which each spin can interact with many other spins across the system, leading to a nontrivial spatial distribution of quantum correlations and resources. Understanding these properties from measurements on the complete many-body state can be challenging, particularly for large systems. This motivates the question of whether partial access to a quantum state, through measurements on a small number of spins, can nevertheless provide useful information about its global properties. Here, we investigate this question in a one-dimensional long-range spin-$1/2$ XXZ model, focusing on quantum magic, or nonstabilizerness, and its relation to entanglement. We show that the stabilizer Rényi entropy (SRE) of a nearest-neighbor two-qubit reduced state retains characteristic features of the full-system SRE across different quantum phases. For more distant spin pairs, pairwise SRE can remain appreciable even when concurrence is strongly suppressed. We further find that SRE and concurrence respond differently to missing couplings, and their spatial patterns together provide information about the interaction network. We then study nonlocal magic across bipartitions using the nonlocal min-relative entropy. Unlike entanglement entropy, nonlocal magic exhibits a stronger dependence on the choice of bipartition, particularly in the XY and continuous-symmetry-breaking phases. Finally, following global quantum quenches, we find that entanglement can increase even when the SRE of a reduced subsystem decreases. Our results demonstrate the complementary information provided by entanglement and nonstabilizerness and the usefulness of partial access to many-body quantum states.",
+    "matched_terms": [
+      "entanglement entropy",
+      "relative entropy",
+      "Renyi",
+      "nonstabilizerness",
+      "stabilizer Renyi"
+    ],
+    "matched_authors": [],
+    "score": 0.0555,
+    "closest": {
+      "label": "Stabilizer Rényi moments beyond entanglement",
+      "row": "Quantum magic",
+      "link": "https://arxiv.org/abs/2610.27596"
+    },
+    "issue": "2027-01-01",
+    "rank": 36
+  },
+  {
+    "id": "2612.45285v1",
+    "title": "Multi-joining Quench via Inhomogeneous State Preparation and Time Evolution",
+    "authors": [
+      "Chen Bai",
+      "Akihiro Miyata",
+      "Weibo Mao",
+      "Masahiro Nozaki"
+    ],
+    "categories": [
+      "cond-mat.stat-mech",
+      "cond-mat.str-el",
+      "gr-qc",
+      "hep-th"
+    ],
+    "published": "2026-12-28",
+    "link": "https://arxiv.org/abs/2612.45285v1",
+    "summary": "We study the time evolution from a spatially inhomogeneous initial system described by a two-dimensional holographic conformal field theory (CFT), which admits a gravitational description. In a specific parameter regime, the initial system approximately consists of mutually unentangled subregions, and the time evolution can introduce interactions between them. We find that, during this time evolution, the entanglement entropy grows logarithmically in time, as in previous joining quench studies. Unlike in previous studies, it also increases or decreases in time by an amount proportional to the characteristic energy scale of the initial system. Furthermore, we apply an effective model, the line tension picture, to describe this entanglement dynamics. We express the entanglement cost in this picture in terms of the chiral and anti-chiral energy densities. On the gravity side, we express the growth of the black hole interior in terms of these energy densities. With these results, we further clarify the relation among two-dimensional holographic CFTs, their gravity duals, and effective models inspired by quantum circuits.",
+    "matched_terms": [
+      "entanglement entropy",
+      "black hole interior",
+      "quantum circuit",
+      "conformal field theory"
+    ],
+    "matched_authors": [],
+    "score": 0.0539,
+    "closest": {
+      "label": "Structure constants in conformal field theories from entanglement bootstrap",
+      "row": "",
+      "link": "https://arxiv.org/abs/2612.29315"
+    },
+    "issue": "2027-01-01",
+    "rank": 37
+  },
+  {
+    "id": "2612.46932v1",
+    "title": "Chiral central charge from modular flow",
+    "authors": [
+      "Nikita Sopenko"
+    ],
+    "categories": [
+      "cond-mat.str-el",
+      "hep-th",
+      "math-ph"
+    ],
+    "published": "2026-12-29",
+    "link": "https://arxiv.org/abs/2612.46932v1",
+    "summary": "We define an index for algebras of observables of one-dimensional quantum systems that provides an obstruction to lattice realization. It coincides with the chiral central charge $c_-$ for holomorphic conformal field theories, but is defined more generally when no symmetries are present. Physically, this index measures the energy current for an entanglement Hamiltonian associated with the system. Due to a relation between algebras of observables and invertible phases of matter in one dimension higher, it also provides a microscopic definition of the invariant of two-dimensional invertible phases.",
+    "matched_terms": [
+      "modular flow"
+    ],
+    "matched_authors": [],
+    "score": 0.0534,
+    "closest": {
+      "label": "Structure constants in conformal field theories from entanglement bootstrap",
+      "row": "",
+      "link": "https://arxiv.org/abs/2612.29315"
+    },
+    "issue": "2027-01-01",
+    "rank": 38
+  },
+  {
+    "id": "2612.46660v1",
+    "title": "Graviton scattering at finite radius in AdS/CFT",
+    "authors": [
+      "Alexandre Homrich"
+    ],
+    "categories": [
+      "hep-th"
+    ],
+    "published": "2026-12-29",
+    "link": "https://arxiv.org/abs/2612.46660v1",
+    "summary": "We compute the four-point correlator of stress tensors in planar $\\mathcal{N} = 4$ SYM at finite 't Hooft coupling, dual to tree-level graviton scattering in type IIB string theory on $\\text{AdS}_5\\times \\text{S}^5$ at finite $R_\\text{AdS}$ in string units. Key is a formula for the structure constants of exchanged operators built entirely in terms of the Quantum Spectral Curve (QSC). This formulation is valid analytically in spin. In particular, we obtain the energy-energy correlator in the stress-tensor state and the Pomeron residue governing high-energy graviton scattering at finite coupling. Inverting the Regge asymptotics from the t-channel allows us to estimate the contribution of heavy operators to the stress-tensor correlator. Combined with exact light operator data, we compute the correlator at generic spacelike configurations. Our results interpolate from weak to strong coupling expansions, and are compared against numerical bootstrap bounds.",
+    "matched_terms": [
+      "AdS/CFT",
+      "dS/CFT",
+      "'t Hooft",
+      "spectral curve"
+    ],
+    "matched_authors": [],
+    "score": 0.0531,
+    "closest": {
+      "label": "Subregion duality, wedge classification and no global symmetries in AdS/CFT",
+      "row": "Bulk reconstruction",
+      "link": "https://arxiv.org/abs/2408.04016"
+    },
+    "issue": "2027-01-01",
+    "rank": 39
+  },
+  {
+    "id": "2612.45424v1",
+    "title": "Leveraging Flexible Auxiliary Qubit Placement for Lattice Surgery Compilation on Color Codes",
+    "authors": [
+      "Hsuan-Chu Chen",
+      "Laura S. Herzog",
+      "Robert Wille"
+    ],
+    "categories": [
+      "quant-ph"
+    ],
+    "published": "2026-12-28",
+    "link": "https://arxiv.org/abs/2612.45424v1",
+    "summary": "Topological quantum error correcting codes are among the leading candidates for fault-tolerant large-scale quantum computation. Lattice surgery has emerged as a core paradigm for performing logical operations on two-dimensional architectures with nearest-neighbor connectivity using topological codes in general. Yet compilation efforts in this context have so far focused almost exclusively on the surface code. The color code, however, offers advantages over the surface code in this setting - in particular, the more flexible structure of its logical operators and the availability of transversal single-qubit Clifford gates. Yet color code compilation remains largely underexplored. In this work, we utilize the flexibility to move logical qubits during the measurement-based execution of the CNOT gate, applied to color codes. While this offers substantial potential, existing compilers utilize this degree of freedom just in a \"coarse-grained\" fashion, i.e., they do not explicitly specify the position of the auxiliary qubit during CNOT execution, effectively treating the entire path as blocked throughout as a simplifying assumption. Here, we leverage this flexibility: by separating the two phases of the lattice surgery CNOT, many crossing paths can be routed in parallel by a suitable choice of auxiliary qubit positions. This \"fine-grained\" routing applies directly to static logical qubit allocations, where control and target qubits remain fixed, and the auxiliary qubit is chosen somewhere along the shortest available path. Furthermore, the flexibility to place the auxiliary qubit can naturally be extended beyond the path itself, leading to the exploitation of movable logical qubits. Evaluations demonstrate that the \"fine-grained\" approach substantially reduces routed circuit depth compared to both the static and dynamic \"coarse-grained\" compilation schemes.",
+    "matched_terms": [
+      "quantum error correcting code",
+      "surface code",
+      "logical qubit",
+      "fault-toleran",
+      "Clifford"
+    ],
+    "matched_authors": [],
+    "score": 0.0522,
+    "closest": {
+      "label": "Code properties of the holographic Sierpinski triangle",
+      "row": "Bulk reconstruction",
+      "link": "https://arxiv.org/abs/2203.01379"
+    },
+    "issue": "2027-01-01",
+    "rank": 40
+  },
+  {
+    "id": "2612.44210v1",
+    "title": "The Emergence of Quantum Error Correction from First-Order Protection of Bell Nonlocality",
+    "authors": [
+      "Hing Man Mavis Tsui",
+      "Yihan Huang",
+      "Ravishankar Ramanathan"
+    ],
+    "categories": [
+      "quant-ph"
+    ],
+    "published": "2026-12-28",
+    "link": "https://arxiv.org/abs/2612.44210v1",
+    "summary": "A Bell experiment returns only classical outcomes, while quantum error correction preserves an entire quantum state. The natural question arises whether quantum nonlocal correlations can be protected using fewer resources than full error correction. Here we offer two complementary answers. First, we show that whenever a maximal Bell score self-tests a pure entangled state, preventing the score from decreasing linearly with the strength of weak local noise requires quantum error correction. This holds for any number of parties, inputs and outputs in the Bell experiment. Specifically, even when no encoding is assumed in advance, first-order protection of the maximal Bell score is possible if and only if the shared state already contains the target entangled state encoded in a way that allows the leading local errors to be corrected. Under independent depolarising noise, this implies that five physical qubits per laboratory are necessary and sufficient to prevent a maximal CHSH violation from decreasing linearly with the noise strength. Second, we show that at finite noise, recovery to a logical qubit alone need not achieve the highest Bell score. For independent phase flips on one side of a CHSH experiment, every additional physical qubit improves the highest score. Increasing the number of noisy qubits from any odd number to the next even one cuts the leading-order CHSH loss by 41.4%, even though it improves neither the optimal entanglement fidelity nor the worst-case memory error. The advantage comes from keeping classical information about the errors, rather than discarding it, and adapting the Bell measurement accordingly.",
+    "matched_terms": [
+      "quantum error correction",
+      "logical qubit"
+    ],
+    "matched_authors": [],
+    "score": 0.0521,
+    "closest": {
+      "label": "Code properties of the holographic Sierpinski triangle",
+      "row": "Bulk reconstruction",
+      "link": "https://arxiv.org/abs/2203.01379"
+    },
+    "issue": "2027-01-01",
+    "rank": 41
+  },
+  {
+    "id": "2612.46618v1",
+    "title": "Holographic Complexity in Flat/CCFT",
+    "authors": [
+      "Reza Fareghbal",
+      "Abolfazl Hassani Majoulan"
+    ],
+    "categories": [
+      "hep-th"
+    ],
+    "published": "2026-12-29",
+    "link": "https://arxiv.org/abs/2612.46618v1",
+    "summary": "In this paper, we investigate holographic CCFT complexity within the framework of flat/CCFT correspondence. Using three-dimensional AdS spacetime written in the BMS coordinate and extremal curves associated with a timelike interval on the boundary, we calculate the area of the region enclosed by spacelike and timelike curves and take its flat-space limit. Remarkably, we find that a particular section of the area approaches a finite value proportional to the product of the real and imaginary parts of the pseudo-entropy. Furthermore, using the Rindler transformation before and after taking the flat-space limit, we investigate the geometric interpretation of the area between extremal curves before the transformation, in relation to the area between the horizons of the BTZ black hole and the area outside the cosmological horizon of flat-space cosmology (FSC). Our results emphasize the importance of timelike entanglement entropy in AdS/CFT for identifying the corresponding quantity in flat/CCFT.",
+    "matched_terms": [
+      "entanglement entropy",
+      "AdS/CFT",
+      "pseudo-entropy",
+      "timelike entanglement",
+      "BTZ",
+      "dS/CFT",
+      "cosmological horizon"
+    ],
+    "matched_authors": [],
+    "score": 0.0513,
+    "closest": {
+      "label": "Properties of the contraction map for holographic entanglement entropy inequalities",
+      "row": "Entropy cone",
+      "link": "https://arxiv.org/abs/2403.13283"
+    },
+    "issue": "2027-01-01",
+    "rank": 42
+  },
+  {
+    "id": "2612.41470v1",
+    "title": "Precision (p)IKKT holography",
+    "authors": [
+      "Monica Guica",
+      "Michele Ligorio",
+      "Adrien Martina"
+    ],
+    "categories": [
+      "hep-th"
+    ],
+    "published": "2026-12-24",
+    "link": "https://arxiv.org/abs/2612.41470v1",
+    "summary": "In this article, we construct the holographic dictionary for asymptotically D-instanton backgrounds, which are conjecturally dual to the (polarised) IKKT matrix model. We confirm that, to a large extent, these setups fit within the framework of holography for non-conformal branes with $p<3$. We perform the Kaluza--Klein reduction of the supergravity modes up to quadratic order and set up the bases of the holographic dictionary using an auxiliary AdS construction, which organises these modes according to their scaling similarity dimension and determines the structure of the counterterms used in holographic renormalisation. We encounter many of the subtleties familiar from top-down examples of AdS/CFT, including operator mixing and finite counterterm ambiguities. We then test our predictions in the pIKKT model, finding agreement between the holographic and matrix model expectation values at leading order, and obtain supergravity predictions for the IKKT three-point correlators from the first subleading order. Finally, we carry out holographic renormalisation in two fully controlled truncations, recovering the expected results, including the holographic Ward identities.",
+    "matched_terms": [
+      "AdS/CFT",
+      "dS/CFT",
+      "matrix model"
+    ],
+    "matched_authors": [],
+    "score": 0.0506,
+    "closest": {
+      "label": "Revisiting holographic codes with fractallike boundary erasures",
+      "row": "Bulk reconstruction",
+      "link": "https://arxiv.org/abs/2411.02825"
+    },
+    "issue": "2027-01-01",
+    "rank": 43
+  },
+  {
+    "id": "2612.51087v1",
+    "title": "TASI Lectures on the S-Matrix Bootstrap and Applications to QCD",
+    "authors": [
+      "Andrea Guerrieri"
+    ],
+    "categories": [
+      "hep-th"
+    ],
+    "published": "2026-12-31",
+    "link": "https://arxiv.org/abs/2612.51087v1",
+    "summary": "These lectures introduce the nonperturbative S-matrix bootstrap in four dimensions. Starting from causality, crossing symmetry and unitarity, we show how these principles bound the low-energy interactions of a massive scalar particle, and we construct numerically the amplitudes at the boundary of the allowed region. We then read their physics: bound states, virtual states, resonances and Regge trajectories. Two applications to the strong interactions follow: $ππ$ scattering, where the bootstrap is combined with chiral symmetry and experimental data, and the growth of the total cross-section at high energy, where it leads to the Froissart bound and beyond. The notes include exercises with sketched solutions, and a short public code to reproduce the first numerical results.",
+    "matched_terms": [
+      "crossing symmetry"
+    ],
+    "matched_authors": [],
+    "score": 0.0505,
+    "closest": {
+      "label": "Quantum information bootstrap (ongoing)",
+      "row": "",
+      "link": null
+    },
+    "issue": "2027-01-01",
+    "rank": 44
+  },
+  {
+    "id": "2612.47012v1",
+    "title": "Four-point correlators with a double-particle operator from bubbling geometries",
+    "authors": [
+      "David Turton",
+      "Alexander Tyukov"
+    ],
+    "categories": [
+      "hep-th"
+    ],
+    "published": "2026-12-29",
+    "link": "https://arxiv.org/abs/2612.47012v1",
+    "summary": "Holographic correlators with multi-particle operators contain valuable dynamical information about strongly coupled field theories that goes beyond the information in correlators of single-particle operators. We compute four-point correlators in strongly coupled four-dimensional $\\mathcal{N}=4$ super Yang-Mills theory in which one operator is a half-BPS double particle, from light probes of Lin-Lunin-Maldacena (LLM) geometries. We do so at cubic order in the deformation of droplets with a single mode. The method requires neither five-point Witten diagrams nor a consistent truncation. We consider two LLM backgrounds, whose respective droplets are an ellipse and a threefold hypotrochoid. We obtain infinite families of supergravity correlators: two families for the ellipse, and five families for the hypotrochoid. In the single-particle basis, one of the ellipse families and four of the hypotrochoid families have non-vanishing Mellin amplitudes. The ellipse correlators agree precisely with a recent bootstrap result. We also verify that the hypotrochoid correlators agree with the double-particle limit of the respective five-point amplitudes, providing a joint test of those amplitudes and our method. In three families, the response of the ten-dimensional dilaton contains a disconnected part, in which one constituent of the double particle propagates freely to the fourth point. It is of the same order in $1/N$ as the connected part, and in two of these families it gives the entire Mellin amplitude. The disconnected part is the difference between the correlators with a single-trace and with a single-particle operator at the fourth point, so in de Donder-Lorentz gauge the dilaton response gives the Mellin amplitude of the correlator with the single-trace operator at that point.",
+    "matched_terms": [
+      "Yang-Mills"
+    ],
+    "matched_authors": [],
+    "score": 0.0503,
+    "closest": {
+      "label": "Notes on algebraic perspective on neural network conformal theories",
+      "row": "Conformal field theory",
+      "link": "https://arxiv.org/abs/2609.37074"
+    },
+    "issue": "2027-01-01",
+    "rank": 45
+  },
+  {
+    "id": "2612.47155v1",
+    "title": "Page entanglement without ergodicity: exact results for sparse and multifractal random states",
+    "authors": [
+      "Giuseppe De Tomasi",
+      "Ivan M. Khaymovich"
+    ],
+    "categories": [
+      "cond-mat.dis-nn",
+      "cond-mat.stat-mech",
+      "cond-mat.str-el",
+      "quant-ph"
+    ],
+    "published": "2026-12-29",
+    "link": "https://arxiv.org/abs/2612.47155v1",
+    "summary": "In this work, we compute the entanglement of random non-ergodic fractal states, extending the results of [Phys. Rev. Lett. 124, 200602 (2020)]. For sparse random pure states, which are random on a support of $N^D$ out of $N$ configurations, and a generic bipartition, $N_A = N^{1/s}$, the state is almost maximally entangled, as Haar-random states, for $D > 1/s$, i.e. as long as its support is larger than the smaller subsystem, while for $D < 1/s$ its entanglement is bounded by the support. For instance, for a bipartition into two halves, $s = 2$, the Rényi entropies are $S_q \\simeq \\log N_A - \\log C_q/(q-1)$ for $D > 1/2$, where $C_q$ are the Catalan numbers, and $S_q \\simeq D \\log N - \\log q!/(q-1)$ for $D < 1/2$. Correspondingly, the entanglement spectrum crosses over from the Marchenko-Pastur law to an exponential distribution, and the von Neumann entropy from the Page value, $\\log N_A - 1/2$, to $\\simeq D \\log N$, up to a constant set by the distribution of the amplitudes. Above the threshold, the entanglement is universal, i.e. independent of the distribution of the amplitudes, so that fractality is invisible to it. We then generalize these results to multifractal states, characterized by a set of fractal dimensions $D_q$, for which the purity interpolates between the Page value and the inverse participation ratio, $\\mathbb{E}\\, I_q \\simeq C_q N_A^{-(q-1)} + \\mathbb{E}\\, \\mathrm{IPR}_q$, with a threshold at $D_q = 1/2$ for the Rényi entropy of order $q$. Finally, we apply our results to the long-time saturation value of the entanglement of multifractal product states evolved by random permutation circuits.",
+    "matched_terms": [
+      "entanglement spectrum",
+      "Renyi"
+    ],
+    "matched_authors": [],
+    "score": 0.0502,
+    "closest": {
+      "label": "Stabilizer Rényi moments beyond entanglement",
+      "row": "Quantum magic",
+      "link": "https://arxiv.org/abs/2610.27596"
+    },
+    "issue": "2027-01-01",
+    "rank": 46
+  },
+  {
+    "id": "2612.49761v1",
+    "title": "Ruijsenaars-Schneider model and defects in 5d $\\mathcal{N}=1^*$ theory",
+    "authors": [
+      "Norton Lee"
+    ],
+    "categories": [
+      "hep-th",
+      "math-ph"
+    ],
+    "published": "2026-12-31",
+    "link": "https://arxiv.org/abs/2612.49761v1",
+    "summary": "We study codimension-two Grukov-Witten type monodromy defects in 5d $\\mathcal{N}=1^*$ supersymmetric gauge theory compactified on a circle. Mathematically, the vacuum expectation value (vev) of the monodromy defect is the generating function of the equivariant Chern polynomial integrals over the moduli space of instantons on the orbifold space $\\mathbb{C}_1\\times \\mathbb{C}_2/(\\mathbb{Z}/p\\mathbb{Z})$, a.k.a affine Laumon space. We show that the vev of the regular monodromy defect in 5d $\\mathcal{N}=1^*$ supersymmetric gauge theory is the eigenfunction of the elliptic Ruijsenaars-Schneider model in the Nekrasov-Shatashvili limit.",
+    "matched_terms": [],
+    "matched_authors": [],
+    "score": 0.05,
+    "closest": {
+      "label": "Monodromy Defects and Bulk Renormalization Group Flows on the Fuzzy Sphere",
+      "row": "Conformal field theory",
+      "link": "https://arxiv.org/abs/2611.10815"
+    },
+    "issue": "2027-01-01",
+    "rank": 47
+  },
+  {
+    "id": "2612.51176v1",
+    "title": "de Sitter holography from a complex conjugate pair of CFTs",
+    "authors": [
+      "Zixia Wei"
+    ],
+    "categories": [
+      "hep-th"
+    ],
+    "published": "2026-12-31",
+    "link": "https://arxiv.org/abs/2612.51176v1",
+    "summary": "We show that dS holography with a standard quantum mechanical interpretation arises from a complex conjugate pair of nonunitary CFTs. The key observation is that a unitary CFT with complex conjugate relevant couplings on the two sides of a Euclidean time reflection prepares a standard quantum state, while its IR is described by such a pair. Holographically, we focus on a pair dual to complex conjugate critical points of a scalar potential where the geometry is close to dS. We study the 2D interface CFT joining the pair and find that, when the pair is close to its collision, it is dual to a universe with a slow-roll inflation of $N\\simeq2π/|{\\rm Im}\\,Δ|$ $e$-folds, where $Δ$ is the dimension of the operator dual to the scalar field. We also construct complex wormholes connecting the pair, and propose how to accommodate the resulting universes in the Hilbert space of a generic quantum mechanical system. The pair lives at complex asymptotic infinities instead of the future infinity, while the limit where it collides explains why the usual dS/CFT works in certain regimes.",
+    "matched_terms": [
+      "wormhole",
+      "de Sitter",
+      "dS/CFT"
+    ],
+    "matched_authors": [],
+    "score": 0.0495,
+    "closest": {
+      "label": "Structure constants in conformal field theories from entanglement bootstrap",
+      "row": "",
+      "link": "https://arxiv.org/abs/2612.29315"
+    },
+    "issue": "2027-01-01",
+    "rank": 48
+  },
+  {
+    "id": "2612.46045v1",
+    "title": "Geometry-Weighted Cut Entropies of Finite Ising Tensor Networks",
+    "authors": [
+      "Jiang Zhang"
+    ],
+    "categories": [
+      "cond-mat.stat-mech"
+    ],
+    "published": "2026-12-29",
+    "link": "https://arxiv.org/abs/2612.46045v1",
+    "summary": "Passing from two to three dimensions (2D to 3D) in Ising tensor networks replaces line cuts by fluctuating membranes, sharply raising contraction cost and altering loop redundancies. Meanwhile, Euclidean geometry in Strassen's tensor spectrum prices sharing one coherent bit across spatial sites by the first intrinsic volume of their convex hull---half the perimeter in 2D, yet still linear in system size in 3D. Here we study what physical and computational structure is captured by averaging bipartite entanglement entropy across isotropic hyperplane cuts of finite 2D and 3D Ising networks. Although not an additive spectral invariant, this directional average equals half the first intrinsic volume of a spatially projected entanglement polytope, coupling multipartite correlations directly to open-leg geometry. Stretching a probe cuboid at a fixed 3D state drives the normalized cost across the single-bit benchmark, revealing a joint response of state and geometry rather than a standalone phase indicator. Across frustrated spin-glass slabs with matched mid-cut dimensions, 3D membranes suffer far larger truncation errors than 2D cuts, showing positive within-group correlation (comparable to uniform cut averages) versus negative correlation in 2D. Exact directional weights further calibrate tensor renormalization and loop filtering, finite-ring central-charge extraction, and spin-glass crossovers.",
+    "matched_terms": [
+      "entanglement entropy",
+      "polytope",
+      "tensor network"
+    ],
+    "matched_authors": [],
+    "score": 0.0489,
+    "closest": {
+      "label": "Properties of the contraction map for holographic entanglement entropy inequalities",
+      "row": "Entropy cone",
+      "link": "https://arxiv.org/abs/2403.13283"
+    },
+    "issue": "2027-01-01",
+    "rank": 49
+  },
+  {
+    "id": "2612.42229v1",
+    "title": "Experimentally Detecting Noisy Entanglement without Full State Tomography",
+    "authors": [
+      "Yan-Han Yang",
+      "Zhi-Bo Chen",
+      "Xin-Zhu Liu",
+      "Jun-Li Jiang",
+      "Xue Yang",
+      "Shao-Ming Fei",
+      "Zhihao Ma",
+      "Ming-Xing Luo"
+    ],
+    "categories": [
+      "quant-ph"
+    ],
+    "published": "2026-12-25",
+    "link": "https://arxiv.org/abs/2612.42229v1",
+    "summary": "Quantifying entanglement in realistic noisy environments remains a central challenge in both fundamental quantum science and quantum technologies. In this paper, we devise an efficient method for characterizing noisy entanglement directly from measurement correlations, without the need for density matrix reconstruction. We construct an entanglement measure utilizing nonlinear two-body correlators and their convex roof extension. For two-qubit states, we derive a tight, experimentally accessible lower bound that enables entanglement certification without tomography, and show that the nonlinear correlator, even without convex roof optimization, can closely approximate both the entanglement of formation and the Tsallis-2 entanglement under moderate noise conditions. We further extend this framework to the detection and quantification of genuine multipartite entanglement in noisy generalized GHZ states. Additionally, we reveal profound connections between these correlation-based quantities and Bell nonlocality, intrinsic quantum randomness, as well as preparation uncertainty relations. Theoretical predictions are experimentally validated using a two-photon polarization-entangled platform, illustrating the practical applicability of our framework for near-term quantum devices.",
+    "matched_terms": [
+      "multipartite entanglement",
+      "genuine multipartite",
+      "entanglement measure"
+    ],
+    "matched_authors": [],
+    "score": 0.0487,
+    "closest": {
+      "label": "Tripartite correlation signal from multipartite entanglement of purification",
+      "row": "Multipartite signals",
+      "link": "https://arxiv.org/abs/2509.08209"
+    },
+    "issue": "2027-01-01",
+    "rank": 50
+  },
+  {
     "id": "2612.39987v1",
     "title": "Spinning Carrollian Correlators",
     "authors": [
